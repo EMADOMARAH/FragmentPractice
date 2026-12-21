@@ -2,6 +2,14 @@
 
 Switch between cars, food and football in a three-tab Android example.
 
+## Screen previews
+
+Static previews rendered from the Android XML layouts. Runtime content and custom controls may differ.
+
+| [Cars tab](app/src/main/res/layout/activity_main.xml) |
+| :---: |
+| <img src="docs/screens/activity_main.png" width="235" alt="Cars tab"> |
+
 ## How it works
 
 A pager adapter uses the selected position to look up a fragment and its tab title. Keep the fragment and title arrays in the same order when adding a page.
